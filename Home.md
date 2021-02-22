@@ -4,25 +4,24 @@ A game development project structure
 
 ```folders
 .
-├── Assets/
-├── Docs/
-├── Game/
-│   ├── Amazon-Appstore/
-│   ├── BlackBerry10/
-│   ├── Chrome-Web-Store/
-│   ├── Cordova/
-│   ├── HTML5-Website/
-│   ├── Kongregate/
-│   ├── NWjs/
-│   ├── Scirra-Arcade/
-│   └── Windows-Store/
-├── Source/
+├── assets/
+├── docs/
+├── game/
+│   ├── amazon-appstore/
+│   ├── chrome-web-store/
+│   ├── cordova/
+│   ├── html5-Website/
+│   ├── kongregate/
+│   ├── linux/
+│   ├── nwjs/
+│   ├── scirra-arcade/
+│   └── windows/
+├── source/
 ├── .editorconfig
 ├── .gitattributes
 ├── .gitignore
 ├── README.md
-├── UNLICENSE
-└── VERSION
+└── LICENSE.md
 ```
 
 ## Introduction
